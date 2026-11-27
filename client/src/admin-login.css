@@ -1,0 +1,37 @@
+.admin-login-page .portal-art {
+  background: linear-gradient(145deg, rgba(10, 31, 70, .92), rgba(15, 47, 98, .83));
+}
+
+.admin-login-page .admin-login-form > p {
+  margin-bottom: 30px;
+}
+
+.admin-login-mark {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 24px;
+  border: 1px solid rgba(202, 163, 91, .35);
+  border-radius: 16px;
+  color: #b48b45;
+  background: #f7f3eb;
+}
+
+.admin-login-form .login-submit {
+  margin-top: 20px;
+}
+
+.admin-login-form .login-help {
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .admin-login-page .portal-left {
+    display: none;
+  }
+
+  .admin-login-page .portal-right {
+    min-height: 100vh;
+  }
+}
